@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-10T18:26:35.062Z",
+  "generated_at": "2026-12-11T19:44:35.038Z",
   "range": {
-    "from": "2026-10-26",
-    "to": "2026-12-09"
+    "from": "2026-10-28",
+    "to": "2026-12-11"
   },
   "expected_trading_days": 32,
   "present": 32,
