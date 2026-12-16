@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-15T13:19:09.871Z",
+  "generated_at": "2026-12-16T14:30:59.249Z",
   "range": {
-    "from": "2026-10-31",
-    "to": "2026-12-14"
+    "from": "2026-11-01",
+    "to": "2026-12-15"
   },
-  "expected_trading_days": 30,
-  "present": 30,
+  "expected_trading_days": 31,
+  "present": 31,
   "explained_holidays": [
     "2026-11-10",
     "2026-11-24"
