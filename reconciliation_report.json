@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-24T19:40:24.276Z",
+  "generated_at": "2026-12-28T23:31:07.153Z",
   "range": {
-    "from": "2026-11-10",
-    "to": "2026-12-24"
+    "from": "2026-11-14",
+    "to": "2026-12-28"
   },
-  "expected_trading_days": 31,
-  "present": 31,
+  "expected_trading_days": 29,
+  "present": 29,
   "explained_holidays": [
-    "2026-11-10",
-    "2026-11-24"
+    "2026-11-24",
+    "2026-12-25"
   ],
   "known_unavailable": [],
   "unexplained_gaps": []
